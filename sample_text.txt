@@ -1,0 +1,8 @@
+Artificial Intelligence is transforming many industries by allowing machines to perform tasks that normally require human intelligence.
+In healthcare, AI helps doctors identify diseases from medical images, predict patient risks, and improve treatment planning.
+In transportation, self-driving cars use AI to understand road signs, detect pedestrians, and make driving decisions.
+In finance, AI systems detect fraud, analyze market trends, and automate customer support.
+Businesses use AI chatbots, recommendation systems, and data analytics to improve customer experience.
+However, AI also creates challenges such as privacy concerns, job displacement, bias, and ethical decision-making.
+Because of this, researchers and companies are working to build AI systems that are safe, transparent, and fair.
+
